@@ -13,10 +13,11 @@ export default function Protected({ children }: ProtectedProps) {
     const pathname = usePathname();
     const user = useUser();
 
-    const REQUIRED_ROLE = "user";
+    const role = user.data?.role;
+    const isAllowed = role === "user" || role === "staff";
 
-     useEffect(() => {
-        if (!user.isLoading && user.data?.role !== REQUIRED_ROLE) {
+    useEffect(() => {
+        if (!user.isLoading && !isAllowed) {
             router.replace(`/login?redirect=${pathname}`);
         }
     }, [user.data, user.isLoading, pathname, router]);
@@ -26,7 +27,7 @@ export default function Protected({ children }: ProtectedProps) {
         return <Loading />;
     }
 
-     if (user.data?.role !== REQUIRED_ROLE) {
+    if (!isAllowed) {
         return null;
     }
 

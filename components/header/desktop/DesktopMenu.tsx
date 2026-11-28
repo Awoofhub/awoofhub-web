@@ -48,7 +48,7 @@ export default function DesktopMenu() {
     setIsOpenDropdown((prev) => !prev);
   };
 
-  const isLoggedIn = currentUser?.role === "user";
+  const isLoggedIn = currentUser?.role === "user" || currentUser?.role === "staff";
 
   return (
     <ul className="hidden lg:flex items-center list-none p-0 m-0">

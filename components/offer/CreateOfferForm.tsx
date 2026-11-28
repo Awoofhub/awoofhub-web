@@ -57,7 +57,7 @@ type CreateOfferFormData = CreateOfferData & {
 
 
 interface Props {
-    onSuccess: () => void;
+  onSuccess: () => void;
 };
 
 export const CreateOfferForm = ({ onSuccess }: Props) => {
@@ -88,7 +88,8 @@ export const CreateOfferForm = ({ onSuccess }: Props) => {
       category: undefined,
       dealType: undefined,
       imageUrl: "",
-      endDate: undefined,
+      // endDate: undefined,
+      endDate: dayjs().add(3, "month"),
       brandName: "",
       value: "",
       location: "",
@@ -118,7 +119,8 @@ export const CreateOfferForm = ({ onSuccess }: Props) => {
       title: Offer.title,
       description: Offer.description,
       brandName: Offer.brandName,
-      endDate: Offer.endDate ? dayjs(Offer.endDate) : dayjs(),
+      // endDate: Offer.endDate ? dayjs(Offer.endDate) : dayjs(),
+      endDate: Offer.endDate ? dayjs(Offer.endDate) : dayjs().add(3, "month"),
       value: Offer.value,
       normalPrice,
       awoofPrice,

@@ -16,15 +16,18 @@ interface FilterProps {
 }
 
 export default function LoginPage({ searchParams }: FilterProps) {
-   const params = use(searchParams);
-    const redirectUrl = params.redirect || "/";
+  const params = use(searchParams);
+  const redirectUrl = params.redirect || "/";
 
   const router = useRouter();
-  
+
   const { data: user, isLoading } = useUser();
 
+  const role = user?.role;
+  const isAllowed = role === "user" || role === "staff";
+
   useEffect(() => {
-    if (!isLoading && user?.role === "user") {
+    if (!isLoading && isAllowed) {
       router.replace(redirectUrl);
     }
   }, [isLoading, user, router, redirectUrl]);
@@ -41,8 +44,8 @@ export default function LoginPage({ searchParams }: FilterProps) {
     );
   }
 
-  if (user?.role === "user") {
-    return null; 
+  if (isAllowed) {
+    return null;
   }
 
   return (

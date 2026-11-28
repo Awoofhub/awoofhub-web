@@ -10,10 +10,7 @@ export const DatePickerField = ({ label, error, compulsory, value, onChange, lab
   // Get 'now' so we can block the past
   const today = dayjs().add(1, 'day');
 
-  // Use a permanent value for now so things don't expire quickly
-  // const formattedValue = value ? dayjs(value) : null;
-
-  const formattedValue = dayjs().add(3, "month");
+  const formattedValue = value ? dayjs(value) : null;
 
   return (
     <LocalizationProvider dateAdapter={AdapterDayjs}>

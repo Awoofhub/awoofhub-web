@@ -18,8 +18,7 @@ export const useCreateOffer = ({ onSuccess }: UseCreateOfferOptions = {}) => {
     const { mutate: submit, isPending } = useMutation({
         mutationFn: createOffer,
         onSuccess: (data) => {
-            queryClient.setQueryData(['offers', data.id], data);
-            queryClient.invalidateQueries({ queryKey: ['offers', "userId", data.contributor.id] });
+            queryClient.invalidateQueries({ queryKey: ['offers'] });
             onSuccess?.(data);
         },
     });

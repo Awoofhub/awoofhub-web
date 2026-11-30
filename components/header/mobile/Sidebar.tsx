@@ -5,13 +5,14 @@ import { capitalizeFirstLetter } from "@/utils/truncate";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { FaRegEnvelope } from "react-icons/fa6";
 import {
   FiHelpCircle,
   FiLogOut,
   FiUser,
 } from "react-icons/fi";
 import { GiAlliedStar } from "react-icons/gi";
+import { LuMessageSquareText } from "react-icons/lu";
+import { RiVerifiedBadgeFill } from "react-icons/ri";
 
 interface Props {
   user: User;
@@ -28,7 +29,8 @@ export default function Sidebar({ user, isOpen, onClose }: Props) {
 
   const navItems = [
     { label: "Profile", icon: <FiUser />, href: `/profile/${user.username}`, },
-    { label: "Messages", icon: <FaRegEnvelope />, href: "/message", showBadge: true, },
+    { label: "Messages", icon: <LuMessageSquareText />, href: "/message", showBadge: true, },
+    { label: "Premium", icon: <RiVerifiedBadgeFill />, href: "/premium-user", },
     { label: "Creator Studio", icon: <GiAlliedStar />, href: `/creator-studio`, },
     { label: "Help & Support", icon: <FiHelpCircle />, href: "/help" },
   ];

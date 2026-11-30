@@ -13,9 +13,10 @@ import { BsChevronDown } from "react-icons/bs";
 import { FaList } from "react-icons/fa6";
 import { FiHelpCircle, FiHome, FiLogOut, FiUser } from "react-icons/fi";
 import { GiAlliedStar } from 'react-icons/gi';
-import { HiOutlineEnvelope } from "react-icons/hi2";
 import { IoNotificationsOutline } from "react-icons/io5";
+import { LuMessageSquareText } from 'react-icons/lu';
 import { PiHeart } from "react-icons/pi";
+import { RiVerifiedBadgeFill } from 'react-icons/ri';
 
 
 export default function DesktopMenu() {
@@ -144,9 +145,14 @@ export default function DesktopMenu() {
                     },
                     {
                       label: "Message",
-                      icon: <HiOutlineEnvelope />,
+                      icon:  <LuMessageSquareText />,
                       href: "/message",
                       badge: messageCount,
+                    },
+                    {
+                      label: "Premium",
+                      icon: <RiVerifiedBadgeFill />,
+                      href: "/premium-user",
                     },
                     {
                       label: "Creator Studio",

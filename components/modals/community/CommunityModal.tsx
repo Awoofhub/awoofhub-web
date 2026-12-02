@@ -1,3 +1,4 @@
+import { COMMUNITY_LINK } from "@/config/constants";
 import { Gift, Lightbulb, MessageSquareHeart, MessagesSquare, SlidersHorizontal, Sparkles, Users, X, Zap } from "lucide-react";
 import { FaPeopleGroup, FaWhatsapp } from "react-icons/fa6";
 
@@ -116,7 +117,7 @@ export default function CommunityModal({ isOpen, onClose }: Props) {
           </p>
 
           <a
-            href="https://chat.whatsapp.com/Lp7SjLs7drx11MxHl5zVgy"
+            href={COMMUNITY_LINK}
             target="_blank"
             rel="noopener noreferrer"
             onClick={onClose}

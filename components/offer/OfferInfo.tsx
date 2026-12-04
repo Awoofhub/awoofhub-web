@@ -88,7 +88,7 @@ export default function OfferInfo({ offer }: Props) {
 
       <section className="text-base leading-relaxed text-gray-600 mb-2">
         <h3 className="text-gray-900 mb-2 text-xs md:text-sm lg:text-base font-bold">Details</h3>
-        <p className="mb-2 text-justify text-muted text-xs lg:text-base">
+        <p className="mb-2 text-justify text-muted text-xs lg:text-base whitespace-pre-line">
           {offer.description}
         </p>
 

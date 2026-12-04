@@ -59,9 +59,6 @@ export default function OfferPage({ params }: Props) {
     );
   }
 
-  console.log("Offer category:", offer.category);
-console.log("Offer category name:", offer.category?.name);
-
   return (
     <div className="bg-white">
       <section className="px-4 md:px-6 lg:px-8 xl:px-12 py-6 lg:py-10 mx-auto max-w-[1440px] border-b border-gray-300 pb-10">

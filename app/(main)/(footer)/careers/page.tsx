@@ -6,10 +6,10 @@ const CAREER_EMAIL = "career@awoofhub.ng";
 
 const jobs = [
   {
-    role: "Customer Success",
-    team: "Support",
+    role: "Community Manager",
+    team: "Community",
     location: "Remote",
-    type: "Full-Time",
+    type: "Volunteer",
   },
 ];
 
@@ -57,7 +57,7 @@ export default function CareersPage() {
           <table className="w-full min-w-[720px] table-fixed text-left">
             <thead>
               <tr className="border-b border-gray-700 bg-[#F6F7F9] text-sm uppercase text-gray-700">
-                <th className="w-[30%] py-4 pl-14 font-normal">Role</th>
+                <th className="w-[25%] xxs:w-[30%] py-4 pl-6 xxs:pl-14 font-normal">Role</th>
                 <th className="w-[25%] py-4 font-normal">Team</th>
                 <th className="w-[25%] py-4 font-normal">Location</th>
                 <th className="py-4 font-normal">Type</th>
@@ -69,7 +69,7 @@ export default function CareersPage() {
                   key={job.role}
                   className="h-[110px] border-b border-gray-200 text-base font-medium"
                 >
-                  <td className="pl-14">{job.role}</td>
+                  <td className="pl-6 xxs:pl-14">{job.role}</td>
                   <td>{job.team}</td>
                   <td>{job.location}</td>
                   <td>{job.type}</td>
@@ -97,7 +97,7 @@ export default function CareersPage() {
               <h5 className="text-xl xs:text-2xl">Email Address</h5>
             </div>
             <h5 className="font-semibold text-2xl text-gray-900">
-              Career@awoofhub.ng
+              career@awoofhub.ng
             </h5>
           </div>
         </div>

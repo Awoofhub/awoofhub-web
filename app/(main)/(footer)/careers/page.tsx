@@ -97,7 +97,7 @@ export default function CareersPage() {
               <h5 className="text-xl xs:text-2xl">Email Address</h5>
             </div>
             <h5 className="font-semibold text-2xl text-gray-900">
-              career@awoofhub.ng
+              careers@awoofhub.ng
             </h5>
           </div>
         </div>

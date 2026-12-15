@@ -199,6 +199,7 @@ export const CreateOfferForm = ({ onSuccess }: Props) => {
           render={({ field, fieldState }) => (
             <FormSelectDropdown
               label="Category"
+              labelClassName={LABEL_CLS}
               data={Categories}
               value={field.value}
               compulsory={true}
